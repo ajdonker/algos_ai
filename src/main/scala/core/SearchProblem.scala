@@ -4,7 +4,7 @@ import it.unibo.algos_ai.problem_representations.Graph
 trait SearchProblem[S, A]:
   def initialState: S
 
-  def successors(state: S): Iterable[(A, S)]
+  def successors(state: S): Iterable[(A, S)] // aka expand(node, problem) 
 
   def isTarget(state: S): Boolean
 
